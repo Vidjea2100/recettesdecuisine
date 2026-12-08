@@ -1,0 +1,196 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Découvrez des recettes de saison et des ustensiles choisis avec soin pour cuisiner au quotidien."
+    />
+    <meta name="theme-color" content="#f8f6f0" />
+    <title>La Table des Saisons — Recettes & beaux ustensiles</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+    <script src="app.js" defer></script>
+  </head>
+  <body>
+    <div class="announcement">
+      <span>La cuisine de saison, tout simplement.</span>
+      <span class="announcement-note">Livraison offerte dès 60 € d’achat</span>
+    </div>
+
+    <header class="site-header">
+      <a class="brand" href="#" aria-label="La Table des Saisons, accueil">
+        <span class="brand-mark" aria-hidden="true">L</span>
+        <span class="brand-name">la table <em>des saisons</em></span>
+      </a>
+      <button class="menu-toggle" type="button" aria-label="Ouvrir le menu" aria-expanded="false">
+        <span></span><span></span>
+      </button>
+      <nav class="main-nav" aria-label="Navigation principale">
+        <a href="#recettes">Les recettes</a>
+        <a href="#boutique">La boutique</a>
+        <a href="#histoire">Notre histoire</a>
+      </nav>
+      <a class="cart-button" href="#boutique" aria-label="Voir le panier">
+        <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+          <path d="M3.5 4h2l2.2 11.1a2 2 0 0 0 2 1.6h8.1a2 2 0 0 0 1.9-1.4L21 8H6.1" />
+          <circle cx="10" cy="20" r="1.25" />
+          <circle cx="18" cy="20" r="1.25" />
+        </svg>
+        <span>Panier</span>
+        <span class="cart-count" aria-live="polite">0</span>
+      </a>
+    </header>
+
+    <main>
+      <section class="hero" aria-labelledby="hero-title">
+        <img
+          class="hero-image"
+          src="https://images.unsplash.com/photo-1490645935967-10de6ba17061?auto=format&fit=crop&w=2000&q=85"
+          alt="Une table généreuse garnie de légumes et de plats faits maison"
+        />
+        <div class="hero-shade"></div>
+        <div class="hero-content">
+          <p class="eyebrow eyebrow-light"><span></span> Manger bon, vivre mieux</p>
+          <h1 id="hero-title">Le goût des<br />choses <em>simples.</em></h1>
+          <p class="hero-copy">
+            Des recettes qui suivent les saisons et de beaux objets pour prendre le temps de cuisiner.
+          </p>
+          <a class="button button-light" href="#recettes">
+            Découvrir les recettes
+            <svg viewBox="0 0 20 20" fill="none" aria-hidden="true">
+              <path d="M3.5 10h13m-5-5 5 5-5 5" />
+            </svg>
+          </a>
+        </div>
+        <div class="hero-caption"><span>01</span> Cuisiner au rythme des saisons</div>
+        <div class="hero-seal" aria-hidden="true">
+          <span>FAIT AVEC</span>
+          <span class="seal-heart">♥</span>
+          <span>LE TEMPS</span>
+        </div>
+      </section>
+
+      <section class="intro section-wrap" id="histoire">
+        <div class="intro-label">
+          <span class="section-number">01 /</span>
+          <span>À notre table</span>
+        </div>
+        <div class="intro-copy">
+          <h2>Moins de chichi,<br />plus de <em>mijoté.</em></h2>
+          <p>
+            La Table des Saisons, c’est un carnet de recettes généreuses et une petite sélection
+            d’ustensiles durables. Pour cuisiner avec ce qu’on a, ce qu’on aime et ce qui pousse près de chez nous.
+          </p>
+          <a class="text-link" href="#boutique">
+            Notre façon de faire <span aria-hidden="true">↗</span>
+          </a>
+        </div>
+        <div class="intro-stamp" aria-label="Bon, simple, de saison">
+          <svg viewBox="0 0 120 120" aria-hidden="true">
+            <defs><path id="stamp-circle" d="M60,60 m-43,0 a43,43 0 1,1 86,0 a43,43 0 1,1 -86,0" /></defs>
+            <text><textPath href="#stamp-circle">BON · SIMPLE · DE SAISON · BON · SIMPLE · DE SAISON · </textPath></text>
+          </svg>
+          <span>✳</span>
+        </div>
+      </section>
+
+      <section class="recipes-section section-wrap" id="recettes">
+        <div class="section-heading">
+          <div>
+            <div class="section-kicker"><span class="section-number">02 /</span> Le carnet</div>
+            <h2>À cuisiner <em>maintenant</em></h2>
+          </div>
+          <a class="text-link desktop-link" href="#recettes">
+            Toutes les recettes <span aria-hidden="true">↗</span>
+          </a>
+        </div>
+        <div class="recipe-tools">
+          <div class="filter-list" role="group" aria-label="Filtrer les recettes">
+            <button class="filter-chip is-active" type="button" data-category="Toutes">Toutes</button>
+            <button class="filter-chip" type="button" data-category="Végétarien">Végétarien</button>
+            <button class="filter-chip" type="button" data-category="Plat">Plats</button>
+            <button class="filter-chip" type="button" data-category="Dessert">Desserts</button>
+          </div>
+          <label class="search-box">
+            <svg viewBox="0 0 20 20" fill="none" aria-hidden="true">
+              <circle cx="8.7" cy="8.7" r="5.7" />
+              <path d="m13 13 4 4" />
+            </svg>
+            <input id="recipe-search" type="search" placeholder="Une envie ?" autocomplete="off" />
+          </label>
+        </div>
+        <div class="recipe-grid" id="recipe-grid"></div>
+        <p class="empty-state" id="recipe-empty" hidden>Aucune recette ne correspond à votre recherche.</p>
+        <a class="text-link mobile-link" href="#recettes">
+          Toutes les recettes <span aria-hidden="true">↗</span>
+        </a>
+      </section>
+
+      <section class="quote-band">
+        <div class="quote-image" role="img" aria-label="Ingrédients frais disposés sur une planche"></div>
+        <div class="quote-content">
+          <span class="quote-mark" aria-hidden="true">“</span>
+          <blockquote>La bonne cuisine, c’est souvent<br />celle qu’on partage.</blockquote>
+          <p>Un peu de saison, beaucoup de cœur.</p>
+        </div>
+      </section>
+
+      <section class="shop-section section-wrap" id="boutique">
+        <div class="section-heading shop-heading">
+          <div>
+            <div class="section-kicker"><span class="section-number">03 /</span> La boutique</div>
+            <h2>Les bons <em>compagnons</em></h2>
+          </div>
+          <p class="shop-intro">
+            Peu d’objets, mais les bons. Ceux qui passent de main en main et durent longtemps.
+          </p>
+        </div>
+        <div class="product-grid" id="product-grid"></div>
+      </section>
+
+      <section class="newsletter">
+        <div class="newsletter-decoration" aria-hidden="true">✳</div>
+        <div class="newsletter-inner">
+          <p class="eyebrow"><span></span> La lettre du marché</p>
+          <h2>Un peu de saison<br />dans votre boîte mail.</h2>
+          <p>Une recette, une idée et les nouvelles du potager. Pas plus, promis.</p>
+          <form class="newsletter-form" id="newsletter-form">
+            <label class="visually-hidden" for="newsletter-email">Votre adresse e-mail</label>
+            <input id="newsletter-email" name="email" type="email" placeholder="Votre adresse e-mail" required />
+            <button type="submit" aria-label="S’inscrire à la newsletter">
+              Je m’inscris <span aria-hidden="true">→</span>
+            </button>
+          </form>
+          <p class="newsletter-message" id="newsletter-message" aria-live="polite"></p>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <a class="brand footer-brand" href="#" aria-label="La Table des Saisons, accueil">
+        <span class="brand-mark" aria-hidden="true">L</span>
+        <span class="brand-name">la table <em>des saisons</em></span>
+      </a>
+      <p>Fait avec soin, en France. &copy; <span id="current-year"></span></p>
+      <div class="footer-links">
+        <a href="#recettes">Recettes</a>
+        <a href="#boutique">Boutique</a>
+        <a href="mailto:bonjour@latabledessaisons.fr">Nous écrire</a>
+      </div>
+    </footer>
+
+    <dialog class="recipe-dialog" id="recipe-dialog" aria-labelledby="dialog-title">
+      <button class="dialog-close" type="button" aria-label="Fermer la recette">×</button>
+      <div id="recipe-detail"></div>
+    </dialog>
+
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  </body>
+</html>
